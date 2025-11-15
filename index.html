@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>airCici</title>
+   <style>
+       input#départ {
+           background: url('images/takeoff.svg') 98% center no-repeat;
+           background-size: 18px 18px;
+           background-color: aliceblue;
+           border-radius: 5px;
+       }
+       input#arrivée {
+           background: url('images/land.svg') 98% center no-repeat;
+           background-size: 18px 18px;
+           background-color: aliceblue;
+           border-radius: 5px;
+       }
+     
+   </style>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Alkatra:wght@400..700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+   <header>
+       <img id="logo" src="images/logo.png" alt="logophoto">
+       <div class="button">
+           <button class="search">Rechercher</button>
+           <button class="login">Se connecter</button>
+       </div>
+       <nav>
+           <div id="menu">
+               <ul>
+                   <li><a href="" class="current">Réserver un vol</a></li>
+                   <li><a href="">Enregistrement</a></li>
+                   <li><a href="">Mes réservations</a></li>
+                   <li><a href="">Informations</a></li>
+                   <li><a href="">Aide</a></li>
+               </ul>
+           </div>
+       </nav>
+   </header>
+
+
+   <hr>
+
+
+   <div>
+       <img class="banniere_image" src="images/seat.jpg" width="900px" height="330px">
+       <div id="banniere_description"><p>Devenez membre, vouagez serein! <a href="">En savoir plus </a></p></div>
+   </div>
+
+
+   <article class="vol">
+   <h1><img id="flight" src="images/flight.png" alt="photo l'avion" width="35px" height="35px">Réserver un vol</h1>
+   <form action="#" method="POST">
+      
+       <div class="form">
+           <div class="group">
+               <label for="type">Type de vol</label>
+               <select class="function" id="type" name="type">
+                   <option>Aller simple</option>
+                   <option>Aller-retour</option>
+                   <option>Multidestination</option>
+               </select>
+           </div>
+          
+           <div class="group">
+               <label for="départ">Départ de</label>
+               <input type="text" name="départ" id="départ" placeholder="Ville de départ">
+           </div>
+          
+           <div class="group">
+               <label for="arrivée">Arrivée à</label>
+               <input type="text" name="arrivée" id="arrivée" placeholder="Ville d'arrivée">
+           </div>
+       </div>
+
+
+       <div class="form">
+           <div class="group">
+               <label for="date_départ">Date de départ</label>
+               <input type="date" name="date_départ" id="date_départ">
+           </div>
+          
+           <div class="group">
+               <label for="date_arrivée">Date d'arrivée</label>
+               <input type="date" name="date_arrivée" id="date_arrivée">
+           </div>
+          
+           <div class="group">
+               <label for="classe">Classe de voyage</label>
+               <select class="class" id="classe" name="classe">
+                   <option>Economy</option>
+                   <option>Premium</option>
+                   <option>Business</option>
+                   <option>La Première</option>
+               </select>
+           </div>
+       </div>
+
+
+       <div class="form">
+           <div class="group">
+               <label>Passagers</label>
+               <div class="passengers">
+                   <div class="passengertype">
+                       <span>Bébé (0-23 mois)</span>
+                       <input type="number" min="0" max="10" value="0">
+                   </div>
+                   <div class="passengertype">
+                       <span>Enfant (2-11 ans)</span>
+                       <input type="number" min="0" max="10" value="0">
+                   </div>
+                   <div class="passengertype">
+                       <span>Adulte (12-64 ans)</span>
+                       <input type="number" min="1" max="10" value="1">
+                   </div>
+                   <div class="passengertype">
+                       <span>Senior (65 ans et plus)</span>
+                       <input type="number" min="0" max="10" value="0">
+                   </div>
+               </div>
+           </div>
+       </div>
+
+
+       <div class="form">
+           <button type="submit" class="envoyer">Envoyer</button>
+       </div>
+      
+   </form>
+</article>
+</body>
+</html>
